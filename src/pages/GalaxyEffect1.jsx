@@ -208,7 +208,7 @@ function GalaxyEffect1() {
         <div className="container">
           <div className="row">
             <div className="col-lg-12">
-                 <div className="relative w-full h-[100vh] bg-black overflow-hidden text-black">
+                 <div className="relative w-full  bg-black overflow-hidden text-black">
       
       <div
         className="absolute left-10 top-1/2 -translate-y-1/2 text-3xl font-semibold z-10"
