@@ -1,7 +1,8 @@
 import React from "react"; 
+import  "../css/Herosection.module.css";
 function Herosection() {
   return ( 
-        <section
+        <section className="hero_text"
       style={{
         position: "relative",
         height: "100vh",

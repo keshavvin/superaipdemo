@@ -5,7 +5,7 @@ function About() {
   return (
     <div>
       <br/><br/><br/><br/>
-      <section className='aboutsection'>
+      <section className='aboutsection_banner'>
         <div className="container">
           <div className="row">
             <div className="col-12">
