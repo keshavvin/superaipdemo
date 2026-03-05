@@ -4,8 +4,7 @@ import Partnerships from "./Partnerships";
 import Testimonial from "./Testimonial";
 // import GalaxyEffect1 from "./GalaxyEffect1";
 import GalaxyEffect1 from "./GalaxyEffect1"; 7
-import FlipCard from "./FlipCard";
-import FAQ from "./FAQ";
+import FlipCard from "./FlipCard"; 
 import ModalCard from "./ModalCard";
 function Home() {
   return (
